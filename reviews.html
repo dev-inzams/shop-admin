@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews - E-Commerce Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>ShopAdmin</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="index.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="products.html">
+                            <i class="fas fa-box"></i>
+                            <span>Products</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="orders.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Orders</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="customers.html">
+                            <i class="fas fa-users"></i>
+                            <span>Customers</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="categories.html">
+                            <i class="fas fa-tags"></i>
+                            <span>Categories</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="reviews.html">
+                            <i class="fas fa-star"></i>
+                            <span>Reviews</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="settings.html">
+                            <i class="fas fa-cog"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="components.html">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Components</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#" class="logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h1>Reviews</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search reviews...">
+                    </div>
+                    <div class="notifications">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://via.placeholder.com/40" alt="Admin">
+                        <span>Admin User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Reviews Content -->
+            <div class="content">
+                <!-- Review Stats -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #e3f2fd; color: #1976d2;">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Total Reviews</h3>
+                            <p class="stat-value">1,256</p>
+                            <span class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 18.5%
+                            </span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #e8f5e9; color: #388e3c;">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Average Rating</h3>
+                            <p class="stat-value">4.6</p>
+                            <span class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 0.2%
+                            </span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #fff3e0; color: #f57c00;">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Approved</h3>
+                            <p class="stat-value">1,134</p>
+                            <span class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 15.3%
+                            </span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #fce4ec; color: #c2185b;">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Pending</h3>
+                            <p class="stat-value">122</p>
+                            <span class="stat-change negative">
+                                <i class="fas fa-arrow-up"></i> 8.2%
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rating Distribution -->
+                <div class="rating-distribution">
+                    <h3>Rating Distribution</h3>
+                    <div class="rating-bars">
+                        <div class="rating-bar">
+                            <span class="rating-label">5 Stars</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 65%;"></div>
+                            </div>
+                            <span class="rating-count">816</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="rating-label">4 Stars</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 25%;"></div>
+                            </div>
+                            <span class="rating-count">314</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="rating-label">3 Stars</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 7%;"></div>
+                            </div>
+                            <span class="rating-count">88</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="rating-label">2 Stars</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 2%;"></div>
+                            </div>
+                            <span class="rating-count">25</span>
+                        </div>
+                        <div class="rating-bar">
+                            <span class="rating-label">1 Star</span>
+                            <div class="progress-bar">
+                                <div class="progress" style="width: 1%;"></div>
+                            </div>
+                            <span class="rating-count">13</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Bar -->
+                <div class="action-bar">
+                    <div class="filters">
+                        <select class="filter-select">
+                            <option>All Reviews</option>
+                            <option>Pending</option>
+                            <option>Approved</option>
+                            <option>Rejected</option>
+                        </select>
+                        <select class="filter-select">
+                            <option>All Ratings</option>
+                            <option>5 Stars</option>
+                            <option>4 Stars</option>
+                            <option>3 Stars</option>
+                            <option>2 Stars</option>
+                            <option>1 Star</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Reviews List -->
+                <div class="reviews-list">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="https://via.placeholder.com/50" alt="Reviewer">
+                                <div>
+                                    <h4>John Doe</h4>
+                                    <span class="review-date">Jan 31, 2024</span>
+                                </div>
+                            </div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="review-product">
+                            <img src="https://via.placeholder.com/40" alt="Product">
+                            <span>Wireless Headphones Pro</span>
+                        </div>
+                        <div class="review-content">
+                            <p>Amazing sound quality! The noise cancellation is top-notch and the battery life exceeds expectations. Highly recommend for anyone looking for premium headphones.</p>
+                        </div>
+                        <div class="review-actions">
+                            <span class="status-badge approved">Approved</span>
+                            <div class="action-buttons">
+                                <button class="btn-icon" title="Reply"><i class="fas fa-reply"></i></button>
+                                <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                <button class="btn-icon delete" title="Delete"><i class="fas fa-trash"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="https://via.placeholder.com/50" alt="Reviewer">
+                                <div>
+                                    <h4>Jane Smith</h4>
+                                    <span class="review-date">Jan 30, 2024</span>
+                                </div>
+                            </div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="review-product">
+                            <img src="https://via.placeholder.com/40" alt="Product">
+                            <span>Smart Watch Series 5</span>
+                        </div>
+                        <div class="review-content">
+                            <p>Great smartwatch with excellent features. The fitness tracking is accurate and the display is crisp. Only wish the battery lasted a bit longer.</p>
+                        </div>
+                        <div class="review-actions">
+                            <span class="status-badge pending">Pending</span>
+                            <div class="action-buttons">
+                                <button class="btn-icon approve" title="Approve"><i class="fas fa-check"></i></button>
+                                <button class="btn-icon reject" title="Reject"><i class="fas fa-times"></i></button>
+                                <button class="btn-icon" title="Reply"><i class="fas fa-reply"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="https://via.placeholder.com/50" alt="Reviewer">
+                                <div>
+                                    <h4>Mike Johnson</h4>
+                                    <span class="review-date">Jan 29, 2024</span>
+                                </div>
+                            </div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="review-product">
+                            <img src="https://via.placeholder.com/40" alt="Product">
+                            <span>USB-C Hub 7-in-1</span>
+                        </div>
+                        <div class="review-content">
+                            <p>Decent product but gets quite hot during use. Works as advertised but build quality could be better for the price.</p>
+                        </div>
+                        <div class="review-actions">
+                            <span class="status-badge approved">Approved</span>
+                            <div class="action-buttons">
+                                <button class="btn-icon" title="Reply"><i class="fas fa-reply"></i></button>
+                                <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                <button class="btn-icon delete" title="Delete"><i class="fas fa-trash"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="https://via.placeholder.com/50" alt="Reviewer">
+                                <div>
+                                    <h4>Sarah Williams</h4>
+                                    <span class="review-date">Jan 28, 2024</span>
+                                </div>
+                            </div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="review-product">
+                            <img src="https://via.placeholder.com/40" alt="Product">
+                            <span>Laptop Stand Adjustable</span>
+                        </div>
+                        <div class="review-content">
+                            <p>Perfect for my home office setup! Very sturdy and the adjustable height is exactly what I needed. Great value for money.</p>
+                        </div>
+                        <div class="review-actions">
+                            <span class="status-badge approved">Approved</span>
+                            <div class="action-buttons">
+                                <button class="btn-icon" title="Reply"><i class="fas fa-reply"></i></button>
+                                <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                <button class="btn-icon delete" title="Delete"><i class="fas fa-trash"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <div class="reviewer-info">
+                                <img src="https://via.placeholder.com/50" alt="Reviewer">
+                                <div>
+                                    <h4>Tom Brown</h4>
+                                    <span class="review-date">Jan 27, 2024</span>
+                                </div>
+                            </div>
+                            <div class="review-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="review-product">
+                            <img src="https://via.placeholder.com/40" alt="Product">
+                            <span>Bluetooth Speaker Mini</span>
+                        </div>
+                        <div class="review-content">
+                            <p>Sound quality is disappointing for the price. The bass is weak and it distorts at higher volumes. Would not recommend.</p>
+                        </div>
+                        <div class="review-actions">
+                            <span class="status-badge pending">Pending</span>
+                            <div class="action-buttons">
+                                <button class="btn-icon approve" title="Approve"><i class="fas fa-check"></i></button>
+                                <button class="btn-icon reject" title="Reject"><i class="fas fa-times"></i></button>
+                                <button class="btn-icon" title="Reply"><i class="fas fa-reply"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <span class="showing">Showing 1-5 of 1,256 reviews</span>
+                    <div class="page-buttons">
+                        <button class="btn-page" disabled><i class="fas fa-chevron-left"></i></button>
+                        <button class="btn-page active">1</button>
+                        <button class="btn-page">2</button>
+                        <button class="btn-page">3</button>
+                        <span>...</span>
+                        <button class="btn-page">252</button>
+                        <button class="btn-page"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Components - E-Commerce Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>ShopAdmin</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="index.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="products.html">
+                            <i class="fas fa-box"></i>
+                            <span>Products</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="orders.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Orders</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="customers.html">
+                            <i class="fas fa-users"></i>
+                            <span>Customers</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="categories.html">
+                            <i class="fas fa-tags"></i>
+                            <span>Categories</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="reviews.html">
+                            <i class="fas fa-star"></i>
+                            <span>Reviews</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="settings.html">
+                            <i class="fas fa-cog"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="components.html">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Components</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#" class="logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h1>UI Components</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search components...">
+                    </div>
+                    <div class="notifications">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://via.placeholder.com/40" alt="Admin">
+                        <span>Admin User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Components Content -->
+            <div class="content">
+                <!-- Component Navigation -->
+                <div class="component-nav">
+                    <a href="#buttons" class="component-link">Buttons</a>
+                    <a href="#modals" class="component-link">Modals</a>
+                    <a href="#tables" class="component-link">Tables</a>
+                    <a href="#forms" class="component-link">Forms</a>
+                    <a href="#cards" class="component-link">Cards</a>
+                    <a href="#badges" class="component-link">Badges</a>
+                    <a href="#alerts" class="component-link">Alerts</a>
+                    <a href="#loaders" class="component-link">Loaders</a>
+                </div>
+
+                <!-- Buttons Section -->
+                <section id="buttons" class="component-section">
+                    <h2 class="section-title">Buttons</h2>
+                    <p class="section-description">Various button styles and sizes for different actions.</p>
+                    
+                    <div class="component-demo">
+                        <h4>Button Variants</h4>
+                        <div class="demo-row">
+                            <button class="btn btn-primary">Primary</button>
+                            <button class="btn btn-secondary">Secondary</button>
+                            <button class="btn btn-success">Success</button>
+                            <button class="btn btn-danger">Danger</button>
+                            <button class="btn btn-warning">Warning</button>
+                            <button class="btn btn-info">Info</button>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Button Sizes</h4>
+                        <div class="demo-row">
+                            <button class="btn btn-primary btn-lg">Large Button</button>
+                            <button class="btn btn-primary">Default Button</button>
+                            <button class="btn btn-primary btn-sm">Small Button</button>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Icon Buttons</h4>
+                        <div class="demo-row">
+                            <button class="btn btn-primary"><i class="fas fa-plus"></i> Add New</button>
+                            <button class="btn btn-secondary"><i class="fas fa-edit"></i> Edit</button>
+                            <button class="btn btn-danger"><i class="fas fa-trash"></i> Delete</button>
+                            <button class="btn btn-success"><i class="fas fa-check"></i> Save</button>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Icon Only Buttons</h4>
+                        <div class="demo-row">
+                            <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                            <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                            <button class="btn-icon delete" title="Delete"><i class="fas fa-trash"></i></button>
+                            <button class="btn-icon" title="Download"><i class="fas fa-download"></i></button>
+                            <button class="btn-icon" title="Share"><i class="fas fa-share-alt"></i></button>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Button States</h4>
+                        <div class="demo-row">
+                            <button class="btn btn-primary">Normal</button>
+                            <button class="btn btn-primary" disabled>Disabled</button>
+                            <button class="btn btn-primary loading">
+                                <i class="fas fa-spinner fa-spin"></i> Loading...
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Modals Section -->
+                <section id="modals" class="component-section">
+                    <h2 class="section-title">Modals</h2>
+                    <p class="section-description">Different modal sizes and types for various use cases.</p>
+                    
+                    <div class="component-demo">
+                        <h4>Modal Sizes</h4>
+                        <div class="demo-row">
+                            <button class="btn btn-primary" onclick="openModal('smallModal')">Small Modal</button>
+                            <button class="btn btn-primary" onclick="openModal('mediumModal')">Medium Modal</button>
+                            <button class="btn btn-primary" onclick="openModal('largeModal')">Large Modal</button>
+                            <button class="btn btn-primary" onclick="openModal('fullModal')">Full Screen Modal</button>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Modal Types</h4>
+                        <div class="demo-row">
+                            <button class="btn btn-success" onclick="openModal('successModal')">Success Modal</button>
+                            <button class="btn btn-danger" onclick="openModal('dangerModal')">Danger Modal</button>
+                            <button class="btn btn-warning" onclick="openModal('warningModal')">Warning Modal</button>
+                            <button class="btn btn-info" onclick="openModal('infoModal')">Info Modal</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tables Section -->
+                <section id="tables" class="component-section">
+                    <h2 class="section-title">Tables</h2>
+                    <p class="section-description">Responsive table styles with various features.</p>
+                    
+                    <div class="component-demo">
+                        <h4>Basic Table</h4>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>#001</td>
+                                    <td>John Doe</td>
+                                    <td>john@example.com</td>
+                                    <td><span class="status-badge active">Active</span></td>
+                                    <td>
+                                        <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>#002</td>
+                                    <td>Jane Smith</td>
+                                    <td>jane@example.com</td>
+                                    <td><span class="status-badge pending">Pending</span></td>
+                                    <td>
+                                        <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>#003</td>
+                                    <td>Mike Johnson</td>
+                                    <td>mike@example.com</td>
+                                    <td><span class="status-badge inactive">Inactive</span></td>
+                                    <td>
+                                        <button class="btn-icon"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete"><i class="fas fa-trash"></i></button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Striped Table</h4>
+                        <table class="data-table table-striped">
+                            <thead>
+                                <tr>
+                                    <th>Product</th>
+                                    <th>Category</th>
+                                    <th>Price</th>
+                                    <th>Stock</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Wireless Headphones</td>
+                                    <td>Electronics</td>
+                                    <td>$99.99</td>
+                                    <td>45</td>
+                                </tr>
+                                <tr>
+                                    <td>Smart Watch</td>
+                                    <td>Electronics</td>
+                                    <td>$199.99</td>
+                                    <td>28</td>
+                                </tr>
+                                <tr>
+                                    <td>Laptop Stand</td>
+                                    <td>Accessories</td>
+                                    <td>$49.99</td>
+                                    <td>67</td>
+                                </tr>
+                                <tr>
+                                    <td>USB-C Hub</td>
+                                    <td>Accessories</td>
+                                    <td>$79.99</td>
+                                    <td>15</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Table with Checkbox</h4>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th><input type="checkbox" class="select-all"></th>
+                                    <th>Order ID</th>
+                                    <th>Customer</th>
+                                    <th>Amount</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>#ORD-001</td>
+                                    <td>John Doe</td>
+                                    <td>$245.00</td>
+                                    <td><span class="status-badge completed">Completed</span></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>#ORD-002</td>
+                                    <td>Jane Smith</td>
+                                    <td>$189.50</td>
+                                    <td><span class="status-badge pending">Pending</span></td>
+                                </tr>
+                                <tr>
+                                    <td><input type="checkbox"></td>
+                                    <td>#ORD-003</td>
+                                    <td>Mike Johnson</td>
+                                    <td>$432.00</td>
+                                    <td><span class="status-badge processing">Processing</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <!-- Forms Section -->
+                <section id="forms" class="component-section">
+                    <h2 class="section-title">Forms</h2>
+                    <p class="section-description">Form elements and input styles.</p>
+                    
+                    <div class="component-demo">
+                        <h4>Input Fields</h4>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Text Input</label>
+                                <input type="text" placeholder="Enter text">
+                            </div>
+                            <div class="form-group">
+                                <label>Email Input</label>
+                                <input type="email" placeholder="Enter email">
+                            </div>
+                            <div class="form-group">
+                                <label>Password Input</label>
+                                <input type="password" placeholder="Enter password">
+                            </div>
+                            <div class="form-group">
+                                <label>Number Input</label>
+                                <input type="number" placeholder="Enter number">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Select & Textarea</h4>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Select Dropdown</label>
+                                <select>
+                                    <option>Select an option</option>
+                                    <option>Option 1</option>
+                                    <option>Option 2</option>
+                                    <option>Option 3</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Textarea</label>
+                                <textarea rows="3" placeholder="Enter description"></textarea>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Form States</h4>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Normal Input</label>
+                                <input type="text" placeholder="Normal state">
+                            </div>
+                            <div class="form-group">
+                                <label>Focus Input</label>
+                                <input type="text" placeholder="Focus state" class="focus">
+                            </div>
+                            <div class="form-group">
+                                <label>Error Input</label>
+                                <input type="text" placeholder="Error state" class="error">
+                                <span class="error-message">This field is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label>Disabled Input</label>
+                                <input type="text" placeholder="Disabled state" disabled>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Toggle Switches</h4>
+                        <div class="demo-row">
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked>
+                                <span class="toggle-slider"></span>
+                            </label>
+                            <label class="toggle-switch">
+                                <input type="checkbox">
+                                <span class="toggle-slider"></span>
+                            </label>
+                            <label class="toggle-switch">
+                                <input type="checkbox" checked disabled>
+                                <span class="toggle-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Checkboxes & Radio Buttons</h4>
+                        <div class="demo-row">
+                            <label class="checkbox-label">
+                                <input type="checkbox" checked>
+                                <span>Checkbox 1</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox">
+                                <span>Checkbox 2</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="radio" checked>
+                                <span>Radio 1</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="radio">
+                                <span>Radio 2</span>
+                            </label>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Cards Section -->
+                <section id="cards" class="component-section">
+                    <h2 class="section-title">Cards</h2>
+                    <p class="section-description">Various card layouts for different content types.</p>
+                    
+                    <div class="component-demo">
+                        <h4>Stat Cards</h4>
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <div class="stat-icon" style="background: #e3f2fd; color: #1976d2;">
+                                    <i class="fas fa-dollar-sign"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3>Total Revenue</h3>
+                                    <p class="stat-value">$124,592</p>
+                                    <span class="stat-change positive">
+                                        <i class="fas fa-arrow-up"></i> 12.5%
+                                    </span>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon" style="background: #e8f5e9; color: #388e3c;">
+                                    <i class="fas fa-shopping-cart"></i>
+                                </div>
+                                <div class="stat-info">
+                                    <h3>Total Orders</h3>
+                                    <p class="stat-value">1,429</p>
+                                    <span class="stat-change positive">
+                                        <i class="fas fa-arrow-up"></i> 8.2%
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Info Cards</h4>
+                        <div class="cards-grid">
+                            <div class="info-card">
+                                <div class="info-card-header">
+                                    <i class="fas fa-users"></i>
+                                    <h4>Total Users</h4>
+                                </div>
+                                <p class="info-card-value">3,847</p>
+                                <p class="info-card-desc">Active users this month</p>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-card-header">
+                                    <i class="fas fa-box"></i>
+                                    <h4>Products</h4>
+                                </div>
+                                <p class="info-card-value">892</p>
+                                <p class="info-card-desc">Products in inventory</p>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-card-header">
+                                    <i class="fas fa-star"></i>
+                                    <h4>Reviews</h4>
+                                </div>
+                                <p class="info-card-value">1,256</p>
+                                <p class="info-card-desc">Customer reviews</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Badges Section -->
+                <section id="badges" class="component-section">
+                    <h2 class="section-title">Badges</h2>
+                    <p class="section-description">Status badges and labels for different states.</p>
+                    
+                    <div class="component-demo">
+                        <h4>Status Badges</h4>
+                        <div class="demo-row">
+                            <span class="status-badge active">Active</span>
+                            <span class="status-badge inactive">Inactive</span>
+                            <span class="status-badge pending">Pending</span>
+                            <span class="status-badge completed">Completed</span>
+                            <span class="status-badge processing">Processing</span>
+                            <span class="status-badge cancelled">Cancelled</span>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Role Badges</h4>
+                        <div class="demo-row">
+                            <span class="role-badge super-admin">Super Admin</span>
+                            <span class="role-badge manager">Manager</span>
+                            <span class="role-badge editor">Editor</span>
+                            <span class="role-badge vip">VIP</span>
+                            <span class="role-badge regular">Regular</span>
+                            <span class="role-badge new">New</span>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Alerts Section -->
+                <section id="alerts" class="component-section">
+                    <h2 class="section-title">Alerts</h2>
+                    <p class="section-description">Alert messages for different contexts.</p>
+                    
+                    <div class="component-demo">
+                        <h4>Alert Types</h4>
+                        <div class="alert alert-success">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Success! Your changes have been saved.</span>
+                            <button class="alert-close"><i class="fas fa-times"></i></button>
+                        </div>
+                        <div class="alert alert-danger">
+                            <i class="fas fa-times-circle"></i>
+                            <span>Error! Something went wrong.</span>
+                            <button class="alert-close"><i class="fas fa-times"></i></button>
+                        </div>
+                        <div class="alert alert-warning">
+                            <i class="fas fa-exclamation-triangle"></i>
+                            <span>Warning! Please check your input.</span>
+                            <button class="alert-close"><i class="fas fa-times"></i></button>
+                        </div>
+                        <div class="alert alert-info">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Info! New updates are available.</span>
+                            <button class="alert-close"><i class="fas fa-times"></i></button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Loaders Section -->
+                <section id="loaders" class="component-section">
+                    <h2 class="section-title">Loaders</h2>
+                    <p class="section-description">Loading indicators and spinners.</p>
+                    
+                    <div class="component-demo">
+                        <h4>Spinners</h4>
+                        <div class="demo-row">
+                            <div class="spinner spinner-sm"></div>
+                            <div class="spinner"></div>
+                            <div class="spinner spinner-lg"></div>
+                        </div>
+                    </div>
+
+                    <div class="component-demo">
+                        <h4>Loading States</h4>
+                        <div class="demo-row">
+                            <button class="btn btn-primary loading" disabled>
+                                <div class="spinner spinner-sm"></div>
+                                Loading...
+                            </button>
+                            <div class="skeleton-loader" style="width: 200px; height: 20px;"></div>
+                            <div class="skeleton-loader" style="width: 150px; height: 20px;"></div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Small Modal -->
+    <div id="smallModal" class="modal">
+        <div class="modal-content modal-sm">
+            <div class="modal-header">
+                <h2>Small Modal</h2>
+                <button class="close-btn" onclick="closeModal('smallModal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>This is a small modal for simple confirmations or messages.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('smallModal')">Cancel</button>
+                <button class="btn btn-primary" onclick="closeModal('smallModal')">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Medium Modal -->
+    <div id="mediumModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Medium Modal</h2>
+                <button class="close-btn" onclick="closeModal('mediumModal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>This is the default medium-sized modal for forms and general content.</p>
+                <div class="form-group">
+                    <label>Example Input</label>
+                    <input type="text" placeholder="Enter something">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('mediumModal')">Cancel</button>
+                <button class="btn btn-primary" onclick="closeModal('mediumModal')">Save</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Large Modal -->
+    <div id="largeModal" class="modal">
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <h2>Large Modal</h2>
+                <button class="close-btn" onclick="closeModal('largeModal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>This is a large modal for displaying more complex content or detailed forms.</p>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>First Name</label>
+                        <input type="text" placeholder="Enter first name">
+                    </div>
+                    <div class="form-group">
+                        <label>Last Name</label>
+                        <input type="text" placeholder="Enter last name">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label>Description</label>
+                    <textarea rows="4" placeholder="Enter description"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('largeModal')">Cancel</button>
+                <button class="btn btn-primary" onclick="closeModal('largeModal')">Save Changes</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Full Screen Modal -->
+    <div id="fullModal" class="modal">
+        <div class="modal-content modal-full">
+            <div class="modal-header">
+                <h2>Full Screen Modal</h2>
+                <button class="close-btn" onclick="closeModal('fullModal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>This is a full-screen modal for maximum content visibility.</p>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('fullModal')">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content modal-sm text-center">
+            <div class="modal-body">
+                <div class="modal-icon success">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Success!</h3>
+                <p>Your action was completed successfully.</p>
+            </div>
+            <div class="modal-footer justify-center">
+                <button class="btn btn-success" onclick="closeModal('successModal')">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Danger Modal -->
+    <div id="dangerModal" class="modal">
+        <div class="modal-content modal-sm text-center">
+            <div class="modal-body">
+                <div class="modal-icon danger">
+                    <i class="fas fa-times-circle"></i>
+                </div>
+                <h3>Error!</h3>
+                <p>Something went wrong. Please try again.</p>
+            </div>
+            <div class="modal-footer justify-center">
+                <button class="btn btn-danger" onclick="closeModal('dangerModal')">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Warning Modal -->
+    <div id="warningModal" class="modal">
+        <div class="modal-content modal-sm text-center">
+            <div class="modal-body">
+                <div class="modal-icon warning">
+                    <i class="fas fa-exclamation-triangle"></i>
+                </div>
+                <h3>Warning!</h3>
+                <p>Are you sure you want to proceed?</p>
+            </div>
+            <div class="modal-footer justify-center">
+                <button class="btn btn-secondary" onclick="closeModal('warningModal')">Cancel</button>
+                <button class="btn btn-warning" onclick="closeModal('warningModal')">Proceed</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Info Modal -->
+    <div id="infoModal" class="modal">
+        <div class="modal-content modal-sm text-center">
+            <div class="modal-body">
+                <div class="modal-icon info">
+                    <i class="fas fa-info-circle"></i>
+                </div>
+                <h3>Information</h3>
+                <p>Here is some important information for you.</p>
+            </div>
+            <div class="modal-footer justify-center">
+                <button class="btn btn-info" onclick="closeModal('infoModal')">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

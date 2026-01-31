@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders - E-Commerce Admin</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span>ShopAdmin</span>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <ul>
+                    <li>
+                        <a href="index.html">
+                            <i class="fas fa-chart-line"></i>
+                            <span>Dashboard</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="products.html">
+                            <i class="fas fa-box"></i>
+                            <span>Products</span>
+                        </a>
+                    </li>
+                    <li class="active">
+                        <a href="orders.html">
+                            <i class="fas fa-shopping-cart"></i>
+                            <span>Orders</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="customers.html">
+                            <i class="fas fa-users"></i>
+                            <span>Customers</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="categories.html">
+                            <i class="fas fa-tags"></i>
+                            <span>Categories</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="reviews.html">
+                            <i class="fas fa-star"></i>
+                            <span>Reviews</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="settings.html">
+                            <i class="fas fa-cog"></i>
+                            <span>Settings</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="components.html">
+                            <i class="fas fa-layer-group"></i>
+                            <span>Components</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="#" class="logout">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Logout</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <h1>Orders</h1>
+                </div>
+                <div class="header-right">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search orders...">
+                    </div>
+                    <div class="notifications">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">3</span>
+                    </div>
+                    <div class="user-profile">
+                        <img src="https://via.placeholder.com/40" alt="Admin">
+                        <span>Admin User</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Orders Content -->
+            <div class="content">
+                <!-- Order Stats -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #e3f2fd; color: #1976d2;">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Total Orders</h3>
+                            <p class="stat-value">1,429</p>
+                            <span class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 8.2%
+                            </span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #e8f5e9; color: #388e3c;">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Completed</h3>
+                            <p class="stat-value">1,156</p>
+                            <span class="stat-change positive">
+                                <i class="fas fa-arrow-up"></i> 12.5%
+                            </span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #fff3e0; color: #f57c00;">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Pending</h3>
+                            <p class="stat-value">187</p>
+                            <span class="stat-change negative">
+                                <i class="fas fa-arrow-down"></i> 3.2%
+                            </span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background: #fce4ec; color: #c2185b;">
+                            <i class="fas fa-times-circle"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>Cancelled</h3>
+                            <p class="stat-value">86</p>
+                            <span class="stat-change negative">
+                                <i class="fas fa-arrow-up"></i> 5.1%
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Bar -->
+                <div class="action-bar">
+                    <div class="filters">
+                        <select class="filter-select">
+                            <option>All Orders</option>
+                            <option>Today</option>
+                            <option>This Week</option>
+                            <option>This Month</option>
+                        </select>
+                        <select class="filter-select">
+                            <option>All Status</option>
+                            <option>Pending</option>
+                            <option>Processing</option>
+                            <option>Completed</option>
+                            <option>Cancelled</option>
+                        </select>
+                    </div>
+                    <button class="btn btn-primary" onclick="openModal('addOrderModal')">
+                        <i class="fas fa-plus"></i> Create Order
+                    </button>
+                </div>
+
+                <!-- Orders Table -->
+                <div class="table-card full-width">
+                    <table class="data-table orders-table">
+                        <thead>
+                            <tr>
+                                <th>
+                                    <input type="checkbox" class="select-all">
+                                </th>
+                                <th>Order ID</th>
+                                <th>Customer</th>
+                                <th>Date</th>
+                                <th>Items</th>
+                                <th>Total</th>
+                                <th>Payment</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td><span class="order-id">#ORD-2024-001</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://via.placeholder.com/30" alt="Customer">
+                                        <span>John Doe</span>
+                                    </div>
+                                </td>
+                                <td>Jan 31, 2024</td>
+                                <td>3 items</td>
+                                <td>$245.00</td>
+                                <td><span class="payment-method"><i class="fas fa-credit-card"></i> Card</span></td>
+                                <td><span class="status-badge completed">Completed</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="View" onclick="openModal('viewOrderModal')"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete" title="Cancel"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td><span class="order-id">#ORD-2024-002</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://via.placeholder.com/30" alt="Customer">
+                                        <span>Jane Smith</span>
+                                    </div>
+                                </td>
+                                <td>Jan 31, 2024</td>
+                                <td>2 items</td>
+                                <td>$189.50</td>
+                                <td><span class="payment-method"><i class="fab fa-paypal"></i> PayPal</span></td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete" title="Cancel"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td><span class="order-id">#ORD-2024-003</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://via.placeholder.com/30" alt="Customer">
+                                        <span>Mike Johnson</span>
+                                    </div>
+                                </td>
+                                <td>Jan 30, 2024</td>
+                                <td>5 items</td>
+                                <td>$432.00</td>
+                                <td><span class="payment-method"><i class="fas fa-credit-card"></i> Card</span></td>
+                                <td><span class="status-badge processing">Processing</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete" title="Cancel"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td><span class="order-id">#ORD-2024-004</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://via.placeholder.com/30" alt="Customer">
+                                        <span>Sarah Williams</span>
+                                    </div>
+                                </td>
+                                <td>Jan 30, 2024</td>
+                                <td>1 item</td>
+                                <td>$156.75</td>
+                                <td><span class="payment-method"><i class="fas fa-university"></i> Bank</span></td>
+                                <td><span class="status-badge completed">Completed</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete" title="Cancel"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td><span class="order-id">#ORD-2024-005</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://via.placeholder.com/30" alt="Customer">
+                                        <span>Tom Brown</span>
+                                    </div>
+                                </td>
+                                <td>Jan 29, 2024</td>
+                                <td>4 items</td>
+                                <td>$298.00</td>
+                                <td><span class="payment-method"><i class="fas fa-credit-card"></i> Card</span></td>
+                                <td><span class="status-badge cancelled">Cancelled</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete" title="Delete"><i class="fas fa-trash"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td><span class="order-id">#ORD-2024-006</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://via.placeholder.com/30" alt="Customer">
+                                        <span>Emily Davis</span>
+                                    </div>
+                                </td>
+                                <td>Jan 29, 2024</td>
+                                <td>2 items</td>
+                                <td>$145.99</td>
+                                <td><span class="payment-method"><i class="fab fa-paypal"></i> PayPal</span></td>
+                                <td><span class="status-badge completed">Completed</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete" title="Cancel"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td><span class="order-id">#ORD-2024-007</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://via.placeholder.com/30" alt="Customer">
+                                        <span>David Wilson</span>
+                                    </div>
+                                </td>
+                                <td>Jan 28, 2024</td>
+                                <td>6 items</td>
+                                <td>$567.50</td>
+                                <td><span class="payment-method"><i class="fas fa-credit-card"></i> Card</span></td>
+                                <td><span class="status-badge processing">Processing</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete" title="Cancel"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><input type="checkbox"></td>
+                                <td><span class="order-id">#ORD-2024-008</span></td>
+                                <td>
+                                    <div class="customer-cell">
+                                        <img src="https://via.placeholder.com/30" alt="Customer">
+                                        <span>Lisa Anderson</span>
+                                    </div>
+                                </td>
+                                <td>Jan 28, 2024</td>
+                                <td>1 item</td>
+                                <td>$89.99</td>
+                                <td><span class="payment-method"><i class="fas fa-credit-card"></i> Card</span></td>
+                                <td><span class="status-badge pending">Pending</span></td>
+                                <td>
+                                    <div class="action-buttons">
+                                        <button class="btn-icon" title="View"><i class="fas fa-eye"></i></button>
+                                        <button class="btn-icon" title="Edit"><i class="fas fa-edit"></i></button>
+                                        <button class="btn-icon delete" title="Cancel"><i class="fas fa-times"></i></button>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <span class="showing">Showing 1-8 of 1,429 orders</span>
+                    <div class="page-buttons">
+                        <button class="btn-page" disabled><i class="fas fa-chevron-left"></i></button>
+                        <button class="btn-page active">1</button>
+                        <button class="btn-page">2</button>
+                        <button class="btn-page">3</button>
+                        <span>...</span>
+                        <button class="btn-page">179</button>
+                        <button class="btn-page"><i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- View Order Modal -->
+    <div id="viewOrderModal" class="modal">
+        <div class="modal-content modal-large">
+            <div class="modal-header">
+                <h2>Order Details - #ORD-2024-001</h2>
+                <button class="close-btn" onclick="closeModal('viewOrderModal')">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="order-details-grid">
+                    <div class="order-info-section">
+                        <h4>Order Information</h4>
+                        <div class="info-row">
+                            <span class="info-label">Order Date:</span>
+                            <span class="info-value">Jan 31, 2024 at 2:30 PM</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Order Status:</span>
+                            <span class="status-badge completed">Completed</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Payment Method:</span>
+                            <span class="info-value"><i class="fas fa-credit-card"></i> Credit Card</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Transaction ID:</span>
+                            <span class="info-value">TXN-987654321</span>
+                        </div>
+                    </div>
+                    <div class="order-info-section">
+                        <h4>Customer Information</h4>
+                        <div class="info-row">
+                            <span class="info-label">Name:</span>
+                            <span class="info-value">John Doe</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Email:</span>
+                            <span class="info-value">john.doe@email.com</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Phone:</span>
+                            <span class="info-value">+1 234-567-8901</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="order-items-section">
+                    <h4>Order Items</h4>
+                    <table class="order-items-table">
+                        <thead>
+                            <tr>
+                                <th>Product</th>
+                                <th>Price</th>
+                                <th>Quantity</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <div class="product-cell">
+                                        <img src="https://via.placeholder.com/40" alt="Product">
+                                        <span>Wireless Headphones Pro</span>
+                                    </div>
+                                </td>
+                                <td>$99.99</td>
+                                <td>1</td>
+                                <td>$99.99</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-cell">
+                                        <img src="https://via.placeholder.com/40" alt="Product">
+                                        <span>USB-C Hub 7-in-1</span>
+                                    </div>
+                                </td>
+                                <td>$79.99</td>
+                                <td>1</td>
+                                <td>$79.99</td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <div class="product-cell">
+                                        <img src="https://via.placeholder.com/40" alt="Product">
+                                        <span>Laptop Stand Adjustable</span>
+                                    </div>
+                                </td>
+                                <td>$49.99</td>
+                                <td>1</td>
+                                <td>$49.99</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <td colspan="3" class="text-right"><strong>Subtotal:</strong></td>
+                                <td>$229.97</td>
+                            </tr>
+                            <tr>
+                                <td colspan="3" class="text-right"><strong>Shipping:</strong></td>
+                                <td>$15.00</td>
+                            </tr>
+                            <tr>
+                                <td colspan="3" class="text-right"><strong>Tax:</strong></td>
+                                <td>$0.03</td>
+                            </tr>
+                            <tr>
+                                <td colspan="3" class="text-right"><strong>Total:</strong></td>
+                                <td><strong>$245.00</strong></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                <div class="shipping-address-section">
+                    <h4>Shipping Address</h4>
+                    <p>John Doe</p>
+                    <p>123 Main Street, Apt 4B</p>
+                    <p>New York, NY 10001</p>
+                    <p>United States</p>
+                    <p>Phone: +1 234-567-8901</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" onclick="closeModal('viewOrderModal')">Close</button>
+                <button class="btn btn-primary"><i class="fas fa-print"></i> Print Invoice</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
